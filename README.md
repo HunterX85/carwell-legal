@@ -3,7 +3,7 @@
 Privacy Policy and Terms of Use for the CarWell iOS app, in English, Ukrainian and Russian,
 served with GitHub Pages at https://hunterx85.github.io/carwell-legal/.
 
-- `privacy/` and `terms/` open the page in the browser language; `en.html`, `uk.html`, `ru.html` are the texts.
+- `privacy/` and `terms/` open the English page; the language links are at the top of each page; `en.html`, `uk.html`, `ru.html` are the texts.
 - The app links to `<site>/privacy/` and `<site>/terms/` (`AppLinks.legalSiteBase` in the app repository).
 - When a text changes, update the "Last updated" date on all three languages.
 
