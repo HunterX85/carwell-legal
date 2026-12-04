@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CarWell</title>
+<link rel="stylesheet" href="../style.css">
+<script>
+  // Open the page in the device language: Ukrainian, Russian, otherwise English.
+  (function () {
+    var langs = navigator.languages || [navigator.language || "en"];
+    for (var i = 0; i < langs.length; i++) {
+      var code = String(langs[i]).toLowerCase().slice(0, 2);
+      if (code === "uk" || code === "ru" || code === "en") { location.replace(code + ".html"); return; }
+    }
+    location.replace("en.html");
+  })();
+</script>
+</head>
+<body>
+<main>
+  <p><a href="en.html">English</a> · <a href="uk.html">Українська</a> · <a href="ru.html">Русский</a></p>
+</main>
+</body>
+</html>
