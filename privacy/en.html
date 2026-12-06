@@ -10,9 +10,9 @@
 <main>
 <nav class="lang"><a href="en.html" aria-current="page">English</a> <a href="uk.html">Українська</a> <a href="ru.html">Русский</a></nav>
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: 4 December 2026</p>
+<p class="updated">Last updated: 6 December 2026</p>
 
-<p>CarWell is an app for keeping track of your car's maintenance. This policy explains what happens to the information you enter in the app. In short: <strong>your data stays on your devices and in your own iCloud account. We, the developer, do not collect it, receive it or see it.</strong></p>
+<p>CarWell is an app for keeping track of your car's maintenance. This policy explains what happens to the information you enter in the app. In short: <strong>your data stays on your devices and in your own iCloud account. The app does not send it to us, the developer: we do not collect it, receive it or see it.</strong> The only exception is what you choose to send us yourself, for example in a support email (see “Contacting support”).</p>
 
 <h2>Who we are</h2>
 <p>CarWell is developed by Serhii Pershuta ("we", "us"). Contact: <a href="mailto:serhiipershuta@gmail.com">serhiipershuta@gmail.com</a>.</p>
@@ -31,16 +31,25 @@
 <ul>
   <li><strong>On your device.</strong> All data is stored locally in the app.</li>
   <li><strong>In your iCloud.</strong> If you are signed in to iCloud and iCloud is enabled for CarWell, the app syncs your data between your devices through Apple's CloudKit, in the private database of your own iCloud account. Only you can access it; we cannot. Apple's handling of iCloud data is described in the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</li>
-  <li><strong>In backup files you create.</strong> When you export a backup, the app makes a file and you choose where it goes (for example, the Files app or a message to yourself). That file contains your data; keep it somewhere safe. The app never uploads it anywhere on its own.</li>
+  <li><strong>In backup files you create.</strong> When you export a backup, the app makes a file and you choose where it goes (for example, the Files app or a message to yourself). The file contains all the history you export, including the VIN, licence plate, photos and receipts. <strong>It is not encrypted and has no password</strong>: anyone who gets a copy can read it, whatever protection your device or iCloud account has. Keep it somewhere safe and share it only with people you trust. The app never uploads it anywhere on its own.</li>
   <li><strong>In PDF reports you create.</strong> A service history PDF is shared only where you choose to send it.</li>
 </ul>
-<p>We do not operate any servers for CarWell, and the app does not send your data to us or to third parties.</p>
+<p>We do not operate any servers for CarWell. The app does not send your data to us. It passes data to others only through iCloud sync with Apple, described above, and when you act yourself, as described below.</p>
+
+<h2>Opening other apps and services</h2>
+<p>Some actions you take in the app hand information to another app or service. This happens only when you tap or share something, never in the background:</p>
+<ul>
+  <li><strong>Apple Maps.</strong> If you tap the address of a tyre storage place, the app opens Apple Maps with the address you entered, so Apple receives that address. The app does not read your current location.</li>
+  <li><strong>Phone.</strong> If you tap a phone number you entered, the app passes it to the Phone app to make the call.</li>
+  <li><strong>Sharing and email.</strong> PDF reports, backup files, photos and emails go through the app or service you pick in the share sheet or mail app (for example Mail, Messages, Files or a cloud drive). From then on, that service's own terms and privacy policy apply.</li>
+  <li><strong>These web pages.</strong> The privacy policy, terms and support pages that the app links to are hosted on GitHub Pages. When you open them, your browser connects to GitHub, which may process technical data about the visit, such as your IP address, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. The pages contain no analytics or advertising of our own. Your car data is not sent to GitHub.</li>
+</ul>
 
 <h2>Photos and camera</h2>
-<p>The camera is used only when you take a photo of your car, a receipt or a document. Photos you pick from your library are chosen through the system picker, so the app does not get access to the rest of your library. Before saving, the app re-encodes photos, which removes their metadata, including the location where the photo was taken.</p>
+<p>The camera is used only when you take a photo of your car, a receipt or a document. Photos you pick from your library are chosen through the system picker, so the app does not get access to the rest of your library. When you add a photo with the camera, the document scanner or the photo picker, the app re-encodes it before saving, which removes its metadata, including the location where the photo was taken. Images restored from a backup file are imported as they are stored in that file and are not re-encoded again. Backups made by CarWell contain the photos as the app saved them, already without that metadata.</p>
 
 <h2>Location</h2>
-<p>CarWell does not use your location.</p>
+<p>CarWell does not access your device's location. An address you type in yourself, such as a tyre storage address, is stored like any other note and is sent to Apple Maps only if you tap it (see above).</p>
 
 <h2>Notifications</h2>
 <p>Maintenance reminders are local notifications scheduled on your device. They do not go through any server, and you can turn them off in the app or in iOS Settings.</p>
@@ -52,6 +61,11 @@
 <p>CarWell contains no analytics or advertising SDKs, does not track you across apps or websites, and does not sell or share your data.</p>
 <p>If you have chosen in iOS settings to share analytics with app developers, Apple may provide us with anonymous crash reports and usage statistics. These do not include the data you enter in the app.</p>
 
+<h2>Contacting support</h2>
+<p>If you write to us by email, for example from Settings › About in the app or from the support page, we receive what you send: your email address and the name shown by your email service, your message, any technical details you include (the app puts its version in the subject of the email it prepares) and any attachments, such as screenshots. We use this only to answer you and to look into the problem.</p>
+<p>Our mailbox is a Gmail account, so your email is also processed by Google as described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. We keep the correspondence only as long as it is needed to handle your request and any follow-up questions about it, and we delete it if you ask us to: write to the same address.</p>
+<p>Please send only what is needed. Before attaching a screenshot or a backup file, consider hiding the VIN, licence plate, addresses and other personal details.</p>
+
 <h2>Purchases</h2>
 <p>If CarWell offers in-app purchases or subscriptions in the future, payments are handled by Apple. We do not receive your payment details; Apple only tells the app which purchases are active.</p>
 
@@ -62,7 +76,7 @@
   <li>To delete the copy in iCloud, go to iOS Settings › [your name] › iCloud › Manage Account Storage › CarWell and delete its data, or delete the cars in the app while iCloud sync is on.</li>
   <li>Backup files and PDF reports you created are under your control; delete them where you saved them.</li>
 </ul>
-<p>Because we do not hold your data, we cannot view, export or delete it for you, but we are happy to help with questions.</p>
+<p>Because we do not hold your app data, we cannot view, export or delete it for you, but we are happy to help with questions. To have your emails with us deleted, write to us.</p>
 
 <h2>Children</h2>
 <p>CarWell is not directed at children and does not knowingly collect personal information from anyone.</p>
